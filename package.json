@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node --watch src/index.js"
   },
-  "author": "Kishan Singh",
+  "author": "Sahil Chilka",
   "license": "ISC",
   "dependencies": {
     "amqplib": "^0.10.9",
@@ -17,7 +17,7 @@
     "mysql2": "^3.15.3",
     "node-cron": "^4.2.1",
     "sequelize": "^6.37.7",
-    "sequelize-cli": "^6.6.3",
+    "sequelize-cli": "^6.6.5",
     "winston": "^3.18.3"
   }
 }
